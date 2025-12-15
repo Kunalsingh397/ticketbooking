@@ -1,31 +1,24 @@
 # Ticket Booking System (MERN)
 
-This workspace contains a MERN (MongoDB Atlas, Express, React, Node) ticket booking system starter.
+A full-stack Ticket Booking application built using the **MERN stack**
+(MongoDB Atlas, Express.js, React.js, Node.js).
 
-Folders:
-- `backend/` — Express API, Mongoose models, auth, shows, bookings.
-- `frontend/` — React app using Material-UI, pages and components.
+## 📁 Project Structure
 
-Quick start:
+- **backend/**  
+  Express API, Mongoose models, authentication, shows, and bookings.
 
-1. Create a MongoDB Atlas cluster and get the connection string.
-2. Copy `backend/.env.example` to `backend/.env` and set `MONGODB_URI` and `JWT_SECRET`.
+- **frontend/**  
+  React application using Material-UI with pages and reusable components.
 
-Backend:
+---
+
+## 🚀 Quick Start
+
+### 1️⃣ MongoDB Setup
+- Create a MongoDB Atlas cluster
+- Copy the connection string
+
+### 2️⃣ Environment Variables
 ```bash
-cd backend
-npm install
-npm run dev   # requires nodemon
-```
-
-Frontend:
-```bash
-cd frontend
-npm install
-npm start
-```
-
-Notes:
-- API routes: `/api/auth`, `/api/shows`, `/api/bookings`.
-- Frontend expects the backend at `http://localhost:5000` (see `frontend/package.json` proxy).
-- Seed shows: `POST /api/shows/seed` (dev only).
+cp backend/.env.example backend/.env
